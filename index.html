@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jingjuan (Catherine) Huang</title>
+  <meta name="description" content="Jingjuan (Catherine) Huang, Ph.D. student at The Ohio State University working on LLM inference, multi-agent LLM systems, RL theory and combinatorial optimization.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="bar">
+    <a class="brand" href="#about">Jingjuan Huang</a>
+    <nav class="menu">
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#activities">Extracurricular</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================== Introduction ============================== -->
+  <section id="about">
+    <div class="intro">
+      <img class="photo" src="assets/avatar.jpg" alt="Photo of Jingjuan Huang" width="180" height="180">
+      <div>
+        <h1>Jingjuan (Catherine) Huang</h1>
+        <p class="role">Ph.D. student, Electrical and Computer Engineering<br>The Ohio State University</p>
+        <p class="links">
+          <a href="mailto:huang.6330@osu.edu">Email</a>
+          <a href="https://www.linkedin.com/in/jingjuan-catherine-huang-69890537b/">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+
+    <p>
+      I am a second-year Ph.D. student in Electrical and Computer Engineering at The Ohio State University (OSU), advised by Prof. <a href="https://kevinliu-osu.github.io/">Jia (Kevin) Liu</a>.
+      My research focuses on LLM inference, multi-agent LLM systems, RL theory and combinatorial optimization.    </p>
+    <p>
+      Before my Ph.D., I received my B.S. in Data Science from the Southern University of Science and Technology (SUSTech), China.
+      I also spent a semester as an exchange student at Nanyang Technological University (NTU), Singapore.
+      In spring 2025, I worked as an AI data engineer at xDAN AI.
+    </p>
+    <p class="callout">
+      I am looking for <strong>research scientist, applied scientist or research engineer internships for summer 2027</strong>.
+      Feel free to reach out by email.
+    </p>
+  </section>
+
+  <!-- ============================== News ============================== -->
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><span class="date">Dec 2026</span> <span>Our paper <em>Localized Deep Neural Actor-Critic for Decentralized MARL: Finite-Time Global Convergence Guarantees</em> was accepted to ICLR 2027.</span></li>
+      <li><span class="date">Nov 2026</span> <span>Our paper on neural RL in POMDPs is on <a href="https://arxiv.org/abs/2611.07069">arXiv</a>.</span></li>
+      <li><span class="date">Oct 2026</span> <span>Passed the Ph.D. qualifying exam.</span></li>
+      <li><span class="date">Sep 2026</span> <span>DEALS, decentralized routing for multi-agent LLM systems, is on <a href="https://arxiv.org/abs/2609.33768">arXiv</a>.</span></li>
+      <li><span class="date">Aug 2026</span> <span>Our gradient-based solver for multi-objective MaxCut is on <a href="https://arxiv.org/abs/2608.25098">arXiv</a>.</span></li>
+      <li><span class="date">Aug 2025</span> <span>Started my Ph.D. at The Ohio State University.</span></li>
+      <li><span class="date">Jun 2025</span> <span>Graduated from SUSTech as an Outstanding Graduate.</span></li>
+    </ul>
+  </section>
+
+  <!-- ============================== Research ============================== -->
+  <section id="research">
+    <h2>Research</h2>
+    <div class="pub">
+      <p class="title"><a href="https://arxiv.org/abs/2609.33768">DEALS: Decentralized Expertise-Aware Load Serving for Multi-Agent LLM Systems</a></p>
+      <p class="authors"><strong>Jingjuan Huang</strong>, Wenbin Wang, Yanchuan Yin, Alvaro Velasquez, Jia Liu</p>
+      <p class="venue">Under review, 2026 &middot; <a href="https://arxiv.org/abs/2609.33768">arXiv</a></p>
+      <p class="summary">Each agent keeps a local task queue and decides whether to solve or forward a task from backlog and success-rate differences, so routing needs no trained router and no extra LLM call.</p>
+    </div>
+    <div class="pub">
+      <p class="title"><a href="https://arxiv.org/abs/2611.07069">Finite-Time Convergence and Regret Guarantees for Neural Reinforcement Learning in POMDPs</a></p>
+      <p class="authors"><strong>Jingjuan Huang</strong>, Zhiyao Zhang, Alvaro Velasquez, Nathaniel D. Bastian, Jia Liu</p>
+      <p class="venue">Under review, 2026 &middot; <a href="https://arxiv.org/abs/2611.07069">arXiv</a></p>
+      <p class="summary">A finite-time error bound for a neural TD critic trained on Markovian POMDP trajectories, combined with policy mirror descent to give sublinear regret for finite-memory policies.</p>
+    </div>
+    <div class="pub">
+      <p class="title"><a href="https://arxiv.org/abs/2608.25098">Parallelizable Gradient-Based Optimization for Multi-Objective MaxCut</a></p>
+      <p class="authors"><strong>Jingjuan Huang</strong>, Cheng-Han Huang, Alvaro Velasquez, Rongrong Wang, Jia Liu, Ismail Alkhouri</p>
+      <p class="venue">Under review, 2026 &middot; <a href="https://arxiv.org/abs/2608.25098">arXiv</a></p>
+      <p class="summary">A GPU-parallel solver that turns multi-objective MaxCut into preference-conditioned MaxCut, with an analysis of its fixed points and their link to Pareto optimality. On the 42-node benchmark, it reaches the exact Pareto front 101&times; faster than the fastest exact solver and 65&times; faster than a simulated quantum method (QAOA). It also runs faster than heuristic methods.</p>
+    </div>
+    <div class="pub">
+      <p class="title">SWEEP: Achieving Global Convergence and Enabling Pareto Front Exploration for Deep Neural MORL</p>
+      <p class="authors">Zhiyao Zhang, Tianchen Zhou, <strong>Jingjuan Huang</strong>, Myeung Suk Oh, Alvaro Velasquez, Nathaniel D. Bastian, Jia Liu</p>
+      <p class="venue">Under review</p>
+    </div>
+    <div class="pub">
+      <p class="title">Localized Deep Neural Actor-Critic for Decentralized MARL: Finite-Time Global Convergence Guarantees</p>
+      <p class="authors">Wenbin Wang, Zhiyao Zhang, <strong>Jingjuan Huang</strong>, Jia Liu</p>
+      <p class="venue">ICLR 2027</p>
+    </div>
+  </section>
+
+  <!-- ============================== Experience ============================== -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <h3>Academic</h3>
+    <div class="item">
+      <div class="row">
+        <p><strong>The Ohio State University</strong>, Graduate Research Associate</p>
+        <p class="when">Aug 2025 &ndash; present</p>
+      </div>
+      <p class="detail">Research on multi-agent LLM serving, RL theory and combinatorial optimization. The papers are listed under <a href="#research">Research</a>.</p>
+    </div>
+
+    <h3>Industry</h3>
+    <div class="item">
+      <div class="row">
+        <p><strong>xDAN AI</strong>, AI Data Engineer</p>
+        <p class="when">Feb 2025 &ndash; May 2025</p>
+      </div>
+      <ul class="bul">
+        <li><b>LLM Mathematical Reasoning Enhancement:</b> Curated large-scale math QA datasets (e.g., OpenR1-Math, GeneralThought, Big-Math-RL), with deduplication, Alpaca/ChatML format normalization, binary-to-open QA conversion and LLM-based difficulty scoring.</li>
+        <li><b>Tool Use Capability Enhancement:</b>
+          <ul class="sub">
+            <li><b>Coding:</b> Fine-tuned xDAN-R2-Thinking with the ToRA framework for code-assisted math solving, reaching 73.3% on AIME 2024 and 93.2% on MATH-500.</li>
+            <li><b>Search:</b> Trained xDAN-L1-3B-Instruct with DeepRetrieval for scholarly search, reaching 50.15% publication recall.</li>
+          </ul>
+        </li>
+        <li><b>Data Synthesis:</b>
+          <ul class="sub">
+            <li><b>Sensitive QA:</b> Used Qwen2.5-14B-Instruct-abliterated with Distilabel and evolved instructions to increase the complexity and diversity of sensitive questions for LLM safety testing.</li>
+            <li><b>Domain QA:</b> Collected expert-level documents (e.g., phosphate anodizing, vitamin D deficiency treatment), segmented them with Easy-Dataset and synthesized QA pairs with DeepSeek-Chat and DeepSeek-Reasoner.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================== Education ============================== -->
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="edu">
+      <img class="logo" src="assets/logos/osu.png" alt="The Ohio State University seal">
+      <div class="body">
+        <div class="row">
+          <p><strong>The Ohio State University (OSU)</strong></p>
+          <p class="when">Aug 2025 &ndash; present</p>
+        </div>
+        <p class="degree">Ph.D. in Electrical and Computer Engineering</p>
+        <p class="detail">GPA: 4.0/4.0 <span class="sep">&middot;</span> Advisor: Prof. Jia (Kevin) Liu</p>
+      </div>
+    </div>
+
+    <div class="edu">
+      <img class="logo" src="assets/logos/sustech.png" alt="SUSTech logo">
+      <div class="body">
+        <div class="row">
+          <p><strong>Southern University of Science and Technology (SUSTech), China</strong></p>
+          <p class="when">Sep 2021 &ndash; Jun 2025</p>
+        </div>
+        <p class="degree">B.S. in Data Science and Big Data Technology</p>
+        <p class="detail">GPA: 3.93/4.0, rank 1/53 <span class="sep">&middot;</span> Advisor: Prof. Yifang Ma</p>
+        <p class="detail">Awards: Guo Xie Birong Scholarship, Outstanding Graduate, Outstanding Undergraduate Thesis</p>
+      </div>
+    </div>
+
+    <div class="edu">
+      <img class="logo" src="assets/logos/ntu.png" alt="Nanyang Technological University coat of arms">
+      <div class="body">
+        <div class="row">
+          <p><strong>Nanyang Technological University (NTU), Singapore</strong></p>
+          <p class="when">Aug 2024 &ndash; Dec 2024</p>
+        </div>
+        <p class="degree">Exchange Student in Data Science and Artificial Intelligence</p>
+        <p class="detail">GPA: 5.0/5.0</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== Extracurricular Activities ============================== -->
+  <section id="activities">
+    <h2>Extracurricular Activities</h2>
+    <div class="item">
+      <div class="row">
+        <p><strong>Student Learning Center, SUSTech</strong>, Academic Advising Mentor</p>
+        <p class="when">Nov 2023 &ndash; Jun 2025</p>
+      </div>
+      <p class="detail">Gave one-on-one academic advising to more than 20 students.</p>
+    </div>
+    <div class="item">
+      <div class="row">
+        <p><strong>Shuren College Student Union, SUSTech</strong>, Outreach Officer</p>
+        <p class="when">Oct 2021 &ndash; Jun 2022</p>
+      </div>
+      <p class="detail">Raised sponsorship for student events from external organizations, including China Merchants Bank and New Oriental Education &amp; Technology Group. The team achieved a 10,000% increase in funding for the 2021&ndash;2022 fiscal year.</p>
+    </div>
+  </section>
+
+  <footer>Last updated December 2026.</footer>
+
+</main>
+
+<script>
+  // Highlight the menu item of the section currently on screen.
+  (function () {
+    var links = document.querySelectorAll('.menu a');
+    var sections = document.querySelectorAll('main section');
+    var picked = null;  // section chosen from the menu, kept until the reader scrolls
+    function update() {
+      var current = sections[0].id;
+      sections.forEach(function (s) {
+        if (s.getBoundingClientRect().top <= window.innerHeight * 0.25) current = s.id;
+      });
+      // The last section is too short to reach the top, so select it at the page bottom.
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = sections[sections.length - 1].id;
+      }
+      if (picked) current = picked;
+      links.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    }
+    links.forEach(function (a) {
+      a.addEventListener('click', function () { picked = a.getAttribute('href').slice(1); update(); });
+    });
+    ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach(function (type) {
+      window.addEventListener(type, function () { picked = null; }, { passive: true });
+    });
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+</script>
+</body>
+</html>
